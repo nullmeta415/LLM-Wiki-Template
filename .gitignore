@@ -5,3 +5,4 @@ tools/*.egg-info/
 *.bak
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+.venv

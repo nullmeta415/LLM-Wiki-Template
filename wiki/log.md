@@ -43,4 +43,9 @@ _Grep all entries: `grep "^## \[" wiki/log.md`_
 
 ---
 
-_Workspace initialized. First entry will appear after `/bootstrap` and first `/ingest`._
+## [2026-05-07 00:00] ingest | Learn Python in Y Minutes
+
+- Pages created: [[sources/learn-python-in-y-minutes]], [[entities/Python]], [[entities/GuidoVanRossum]], [[entities/LearnXInYMinutes]], [[concepts/list]], [[concepts/tuple]], [[concepts/dictionary]], [[concepts/set]], [[concepts/function]], [[concepts/class]], [[concepts/inheritance]], [[concepts/generator]], [[concepts/decorator]], [[concepts/iterator]], [[concepts/comprehension]], [[concepts/closure]], [[concepts/first-class-function]], [[concepts/match-case]]
+- Pages updated: [[wiki/index]]
+- Contradictions found: none
+- Notes: Focus on all topics. Language: English. First ingest for this workspace.

@@ -8,19 +8,20 @@ total_concepts: 26
 
 # Wiki Index
 
-_Last updated: 2026-05-10_
+_Last updated: 2026-05-12_
 _Auto-maintained by Agent. Do not edit manually — use `/reindex` to rebuild._
 
 ---
 
-## Sources (2)
+## Sources (3)
 
 - [[sources/learn-python-in-y-minutes]] — Comprehensive Python crash-course tutorial (Louie Dinh, learnxinyminutes.com)
 - [[sources/django-roadmap-from-beginner-to-advanced]] — Django learning roadmap from beginner to advanced (Amrit)
+- [[sources/path-expression]] — Path expression in query languages and concurrency control (Wikipedia)
 
 ---
 
-## Entities (12)
+## Entities (13)
 
 - [[entities/Django]] — High-level Python web framework following MVT pattern
 - [[entities/MVT]] — Architectural pattern used by Django (Model-View-Template)
@@ -34,10 +35,11 @@ _Auto-maintained by Agent. Do not edit manually — use `/reindex` to rebuild._
 - [[entities/Python]] — High-level programming language created by Guido van Rossum
 - [[entities/GuidoVanRossum]] — Creator of the Python programming language
 - [[entities/LearnXInYMinutes]] — Platform providing quick tutorials for programming languages
+- [[entities/XPath]] — XML Path Language for querying XML documents
 
 ---
 
-## Concepts (26)
+## Concepts (32)
 
 - [[concepts/model-view-template]] — Django's architectural pattern separating Model, View, Template
 - [[concepts/request-response-lifecycle]] — Sequence of steps in Django's request handling
@@ -65,6 +67,11 @@ _Auto-maintained by Agent. Do not edit manually — use `/reindex` to rebuild._
 - [[concepts/tuple]] — Immutable ordered collection
 - [[concepts/dictionary]] — Mutable key-value mapping
 - [[concepts/set]] — Unordered collection of unique elements
+- [[concepts/query-language]] — Computer language for retrieving and manipulating data
+- [[concepts/concurrency-control]] — Manages access to shared resources in concurrent systems
+- [[concepts/regular-expression]] — Sequence of characters defining a search pattern for string matching
+- [[concepts/graph-data-structure]] — Data structure consisting of vertices and edges representing relationships
+- [[concepts/asynchronous-circuits]] — Digital circuits operating without a global clock signal
 
 ---
 

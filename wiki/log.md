@@ -11,7 +11,6 @@ _Grep all entries: `grep "^## \[" wiki/log.md`_
 ---
 
 ## Format Reference
-
 ```
 ## [2026-04-19 14:30] ingest | Karpathy LLM Wiki Gist
 
@@ -56,3 +55,10 @@ _Grep all entries: `grep "^## \[" wiki/log.md`_
 - Pages updated: [[wiki/index]]
 - Contradictions found: none
 - Notes: Focus on everything. Language: English.
+
+## [2026-05-12 00:00] ingest | Path expression
+
+- Pages created: [[sources/path-expression]], [[entities/XPath]], [[concepts/query-language]], [[concepts/concurrency-control]], [[concepts/regular-expression]], [[concepts/graph-data-structure]], [[concepts/asynchronous-circuits]]
+- Pages updated: [[wiki/index]]
+- Contradictions found: none
+- Notes: Focus on every aspect and every entity and concept. Language: English.

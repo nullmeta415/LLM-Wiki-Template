@@ -1,48 +1,70 @@
 ---
 type: index
-last_updated: "2026-05-07"
-total_sources: 1
-total_entities: 3
-total_concepts: 13
+last_updated: "2026-05-10"
+total_sources: 2
+total_entities: 12
+total_concepts: 26
 ---
 
 # Wiki Index
 
-_Last updated: 2026-05-07_
+_Last updated: 2026-05-10_
 _Auto-maintained by Agent. Do not edit manually — use `/reindex` to rebuild._
 
 ---
 
-## Sources (1)
+## Sources (2)
 
 - [[sources/learn-python-in-y-minutes]] — Comprehensive Python crash-course tutorial (Louie Dinh, learnxinyminutes.com)
+- [[sources/django-roadmap-from-beginner-to-advanced]] — Django learning roadmap from beginner to advanced (Amrit)
 
 ---
 
-## Entities (3)
+## Entities (12)
 
+- [[entities/Django]] — High-level Python web framework following MVT pattern
+- [[entities/MVT]] — Architectural pattern used by Django (Model-View-Template)
+- [[entities/ORM]] — Django's Object-Relational Mapping system
+- [[entities/Middleware]] — Django's request/response processing system
+- [[entities/Class-Based-Views]] — Django's class-based view system
+- [[entities/Function-Based-Views]] — Django's function-based view system
+- [[entities/Django-REST-Framework]] — Django's REST API framework
+- [[entities/Celery]] — Task queue system used with Django
+- [[entities/Django-Channels]] — Real-time WebSocket support for Django
 - [[entities/Python]] — High-level programming language created by Guido van Rossum
 - [[entities/GuidoVanRossum]] — Creator of the Python programming language
 - [[entities/LearnXInYMinutes]] — Platform providing quick tutorials for programming languages
 
 ---
 
-## Concepts (13)
+## Concepts (26)
 
-- [[concepts/list]] — Mutable ordered collection with dynamic resizing and rich methods
-- [[concepts/tuple]] — Immutable ordered collection; used for fixed data and dict keys
-- [[concepts/dictionary]] — Mutable key-value mapping with hashable keys and ordered insertion (3.7+)
-- [[concepts/set]] — Unordered collection of unique elements with set-algebra operations
-- [[concepts/function]] — First-class callable with support for *args, **kwargs, and multiple return values
-- [[concepts/class]] — Blueprint for objects with instance/class/static methods and properties
-- [[concepts/inheritance]] — Single and multiple inheritance with Method Resolution Order (MRO)
-- [[concepts/generator]] — Lazy value producer using yield; memory-efficient for large sequences
-- [[concepts/decorator]] — Callable wrapping pattern using @ syntax; preserves metadata with functools.wraps
-- [[concepts/iterator]] — Stateful object producing values one at a time via next()
-- [[concepts/comprehension]] — Concise syntax for building lists, sets, dicts, and generator expressions
-- [[concepts/closure]] — Nested function capturing enclosing scope variables
-- [[concepts/first-class-function]] — Functions as values: passable, returnable, assignable
-- [[concepts/match-case]] — Structural pattern matching introduced in Python 3.10
+- [[concepts/model-view-template]] — Django's architectural pattern separating Model, View, Template
+- [[concepts/request-response-lifecycle]] — Sequence of steps in Django's request handling
+- [[concepts/project-vs-app]] — Distinction between Django projects and apps
+- [[concepts/models]] — Python classes defining database structure in Django
+- [[concepts/views]] — Functions/classes handling request logic in Django
+- [[concepts/templates]] — HTML layout files using Django Template Language
+- [[concepts/urls]] — URL patterns mapping to views in Django
+- [[concepts/middleware]] — Global request/response processing hooks
+- [[concepts/signals]] — Decoupled communication mechanism in Django
+- [[concepts/class-based-views]] — Views implemented as Python classes
+- [[concepts/function-based-views]] — Views implemented as Python functions
+- [[concepts/django-orm]] — Database abstraction layer in Django
+- [[concepts/migrations]] — System for propagating schema changes
+- [[concepts/admin-interface]] — Auto-generated CRUD interface
+- [[concepts/forms]] — Handling user input and validation
+- [[concepts/authentication]] — User verification systems
+- [[concepts/security]] — Protection against common web vulnerabilities
+- [[concepts/caching]] — Performance optimization techniques
+- [[concepts/task-queues]] — Asynchronous background processing
+- [[concepts/websockets]] — Real-time bidirectional communication
+- [[concepts/deployment]] — Publishing applications to production
+- [[concepts/testing]] — Verifying correctness of code
+- [[concepts/list]] — Mutable ordered collection with dynamic resizing
+- [[concepts/tuple]] — Immutable ordered collection
+- [[concepts/dictionary]] — Mutable key-value mapping
+- [[concepts/set]] — Unordered collection of unique elements
 
 ---
 

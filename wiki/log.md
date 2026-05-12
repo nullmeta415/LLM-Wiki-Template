@@ -49,3 +49,10 @@ _Grep all entries: `grep "^## \[" wiki/log.md`_
 - Pages updated: [[wiki/index]]
 - Contradictions found: none
 - Notes: Focus on all topics. Language: English. First ingest for this workspace.
+
+## [2026-05-10 00:00] ingest | Django Roadmap-From Beginner to Advanced
+
+- Pages created: [[sources/django-roadmap-from-beginner-to-advanced]], [[entities/Django]], [[entities/MVT]], [[entities/ORM]], [[entities/Middleware]], [[entities/Class-Based-Views]], [[entities/Function-Based-Views]], [[entities/Django-REST-Framework]], [[entities/Celery]], [[entities/Django-Channels]], [[concepts/model-view-template]], [[concepts/request-response-lifecycle]], [[concepts/project-vs-app]], [[concepts/models]], [[concepts/views]], [[concepts/templates]], [[concepts/urls]], [[concepts/middleware]], [[concepts/signals]], [[concepts/class-based-views]], [[concepts/function-based-views]], [[concepts/django-orm]], [[concepts/migrations]], [[concepts/admin-interface]], [[concepts/forms]], [[concepts/authentication]], [[concepts/security]], [[concepts/caching]], [[concepts/task-queues]], [[concepts/websockets]], [[concepts/deployment]], [[concepts/testing]]
+- Pages updated: [[wiki/index]]
+- Contradictions found: none
+- Notes: Focus on everything. Language: English.

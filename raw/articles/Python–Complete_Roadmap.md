@@ -3,7 +3,7 @@ title: ‎Google Gemini
 source: https://gemini.google.com/gem/eac854e5412a/b4bd1a7118a20f1b
 author:
   - Amrit
-published:
+published: 2026-05-13
 created: 2026-05-12
 description: Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.
 tags:

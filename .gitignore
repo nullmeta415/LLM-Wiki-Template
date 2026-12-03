@@ -6,3 +6,5 @@ tools/*.egg-info/
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .venv
+# local Claude settings can hold API keys
+.claude/settings.local.json
